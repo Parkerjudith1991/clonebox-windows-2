@@ -62,3 +62,4 @@ Take one clean snapshot on day one and never install into it directly. Clone fro
 Clonebox Windows 2 is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an independent interview-style write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:0055064caa -->
+
